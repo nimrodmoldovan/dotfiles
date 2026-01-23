@@ -11,7 +11,6 @@ return {
 	{
 		"olivercederborg/poimandres.nvim",
 		lazy = false,
-		priority = 1000,
 		config = function()
 			require("poimandres").setup({})
 		end,
@@ -19,6 +18,7 @@ return {
 	{
 		"datsfilipe/vesper.nvim",
 		lazy = false,
+		priority = 1000,
 		config = function()
 			require("vesper").setup({
 				transparent = true, -- Boolean: Sets the background to transparent
@@ -31,8 +31,8 @@ return {
 				},
 				overrides = {}, -- A dictionary of group names, can be a function returning a dictionary or a table.
 				palette_overrides = {},
-				vim.cmd.colorscheme("poimandres"),
 			})
+			vim.cmd.colorscheme("vesper")
 		end,
 	},
 }
