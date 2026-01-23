@@ -17,4 +17,8 @@ return {
 			vim.cmd.colorscheme("poimandres")
 		end,
 	},
+	{
+		"datsfilipe/vesper.nvim",
+		lazy = false,
+	},
 }
