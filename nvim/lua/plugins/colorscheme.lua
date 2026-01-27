@@ -1,5 +1,21 @@
 return {
 	{
+		"maxmx03/fluoromachine.nvim",
+		lazy = false,
+		config = function()
+			local fm = require("fluoromachine")
+
+			fm.setup({
+				glow = true,
+				theme = "fluoromachine",
+				transparent = true,
+			})
+		end,
+	},
+	{
+		"bjarneo/ash.nvim",
+	},
+	{
 		"rose-pine/neovim",
 		name = "rose-pine",
 		lazy = false,
