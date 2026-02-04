@@ -32,13 +32,6 @@ return {
 		end,
 	},
 	{
-		"pbrisbin/vim-colors-off",
-		lazy = false,
-		config = function()
-			vim.g.colors_off_a_little = 1
-		end,
-	},
-	{
 		"datsfilipe/vesper.nvim",
 		lazy = false,
 		priority = 1000,
