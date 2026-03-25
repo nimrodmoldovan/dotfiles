@@ -23,9 +23,7 @@ return {
     {
         "AlexvZyl/nordic.nvim",
         lazy = false,
-        priority = 1000,
         config = function()
-            vim.cmd.colorscheme("nordic")
         end,
     },
     {
@@ -38,6 +36,7 @@ return {
     {
         "datsfilipe/vesper.nvim",
         lazy = false,
+        priority = 1000,
         config = function()
             require("vesper").setup({
                 transparent = true,   -- Boolean: Sets the background to transparent
